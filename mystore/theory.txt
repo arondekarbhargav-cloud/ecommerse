@@ -1,0 +1,88 @@
+Django Template
+
+1. if we want to add one html file to another html file in django project then we use include tag
+
+syntax:
+
+{% include "html_file "%}
+
+
+{* Extends 'html_page '}
+=============================================
+
+static file configurations
+
+step 1 : create static floder inside main project directory
+
+step 2 : create css,js,images folder inside static folder
+
+step 3 : create css file inside css or take a file inside images folder 
+
+step 4 : open setings.py file and do following changes   ---->    (STATICFILES_DIRS=[os.path.join(BASE_DIR),"static"])
+
+step 5 : load static file using {% load static %} in first line of template/html file
+
+step 6 : link css file in html/template using {% static 'css/file_name.css'%}
+
+strp 7 : save template file and run....
+
+
+===================================================================
+
+
+Mysql database Configuration steps
+
+step 1 : create one database in your musql server
+
+step 2 : mention your  app_name inside installed_app list
+
+step 3 : Open setings.py file and write below code in databases dictionary
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': "p434_ecom_db",
+        'USERNAME':'root',
+        'PASSWORD':'Bhargav@123',
+        'HOST':'localhost',
+        'PORT':'3306',
+    }
+}
+
+step 4 : install mysqlclient in env
+
+===============================================================
+
+to create or insert data in user tables we use below queryset
+
+===========================================================
+
+to store image we need to pillow module in env
+
+python manage.py makemigrations
+
+to convert py model class into sql statements
+used to create 
+
+==============================================================
+
+command to create superuser
+
+python manage.py createsuperuser
+
+USERNAME
+email
+PASSWORD
+password
+
+================================================================
+
+Media file configuration 
+
+step 1 : create media folder inside main project
+
+step 2 : open settings
+
+MEDIA_URL='media/'
+MEDIA_ROOT=os.path.join(BASE_DIR,'media/')
+
+step 3 : open urls.py file make following changes

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Login | MyStore{% endblock %}
+{% block main %}
+<form method="post" action="{% url 'login' %}" class="panel mx-auto" style="max-width:420px">
+  {% csrf_token %}
+  <h1 class="h3 mb-3">Login</h1>
+  {% if error %}<div class="alert alert-danger" role="alert">{{ error }}</div>{% endif %}
+  <label class="form-label" for="username">Username</label>
+  <input class="form-control mb-3" id="username" name="username" autocomplete="username" required>
+  <label class="form-label" for="password">Password</label>
+  <input class="form-control mb-3" type="password" id="password" name="password" autocomplete="current-password" required>
+  <button class="btn btn-sun w-100 mb-3">Login</button>
+  <a href="{% url 'register' %}">Not registered yet?</a>
+</form>
+{% endblock main %}
