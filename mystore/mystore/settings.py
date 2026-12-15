@@ -13,6 +13,8 @@ https://docs.djangoproject.com/en/5.1/ref/settings/
 from pathlib import Path
 
 import os
+SECRET_KEY = os.environ.get('SECRET_KEY', 'dev-only-key-change-me')
+WSGI_APPLICATION = 'mystore.wsgi.application'
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -27,7 +29,7 @@ SECRET_KEY = 'django-insecure-r$36ni7hq%#t59va7p*-8f5-ju27jf72y_wzjy+1m#8(1!)&&h
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['.vercel.app' ,'127.0.0.1', 'localhost']
 
 
 # Application definition
