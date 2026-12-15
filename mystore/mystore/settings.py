@@ -13,7 +13,7 @@ https://docs.djangoproject.com/en/5.1/ref/settings/
 from pathlib import Path
 
 import os
-SECRET_KEY = os.environ.get('SECRET_KEY', 'dev-only-key-change-me')
+SECRET_KEY = os.environ.get('SECRET_KEY', 'temporary-build-key-change-me')
 WSGI_APPLICATION = 'mystore.wsgi.application'
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -35,7 +35,7 @@ ALLOWED_HOSTS = ['.vercel.app' ,'127.0.0.1', 'localhost']
 # Application definition
 
 INSTALLED_APPS = [
-    'django.contrib.admin',
+    'django.contrib.admin'
     'django.contrib.auth',
     'django.contrib.contenttypes',
     'django.contrib.sessions',
@@ -88,7 +88,12 @@ DATABASES = {
         'PORT':'3306',
     }
 }
-
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
+    }
+}
 
 # Password validation
 # https://docs.djangoproject.com/en/5.1/ref/settings/#auth-password-validators
