@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "mystore/mystore/wsgi.py": {
+      "includeFiles": "mystore/**"
+    }
+  }
+}
