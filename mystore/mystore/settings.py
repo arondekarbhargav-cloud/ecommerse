@@ -35,7 +35,7 @@ ALLOWED_HOSTS = ['.vercel.app' ,'127.0.0.1', 'localhost']
 # Application definition
 
 INSTALLED_APPS = [
-    'django.contrib.admin'
+    'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
     'django.contrib.sessions',
@@ -86,12 +86,6 @@ DATABASES = {
         'PASSWORD':'Bhargav@123',
         'HOST':'localhost',
         'PORT':'3306',
-    }
-}
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
 
